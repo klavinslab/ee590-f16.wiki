@@ -1,4 +1,8 @@
-# EE590 Wiki
+# EE590: Advanced Embedded System Programming
+
+## Lecture Notes
+
+* [Lecture 1](https://docs.google.com/presentation/d/1Rf3coXa74rykuRMUzci3XRiQxD9GK58qDlst4bdgaO4/edit?usp=sharing)
 
 ## Homework
 
