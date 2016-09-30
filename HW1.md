@@ -67,5 +67,9 @@ Try drawing the FSM out to see what it does. Look up Finite State Machine on Wik
 +4.5123
 ```
 
-but not strings from the alphabet 0123456789+-. that do no represent valid numbers, like 0-.0. 
+but not strings from the alphabet 0123456789+-. that do no represent valid numbers, like
+
+```c
+0-.0
+```
      
