@@ -31,10 +31,11 @@
 ./fsm file string
 ```
 
-Use a comma separated value (.csv) file for the input. The first line should have the alphabet. The remaining lines should be state numbers, separated by commas. For example, the FSM we discussed in class would have an input file abc.csv:
+Use a comma separated value (.csv) file for the input. The first line should have the alphabet. The second line should list the accept states in the fsm. All other states should reject. The remaining lines should be state numbers, separated by commas. For example, the FSM we discussed in class would have an input file abc.csv:
 
 ```c
 abc
+2
 1,3,3
 3,1,3
 3,2,3
@@ -50,6 +51,7 @@ for example. Try your code on the regular expression (xy)|(zy*x), computed by th
 
 ```c
 xyz
+3
 1,4,3,4
 4,3,2,4
 2,4,4,4
