@@ -46,7 +46,7 @@ and you would run
 ./fsm abc.csv abbbc
 ```
 
-for example. Try your code on the regular expression (xy)|(z*yx), computed by the following FSM. 
+for example. Try your code on the regular expression (xy)|(zy*x), computed by the following FSM. 
 
 ```c
 xyz
