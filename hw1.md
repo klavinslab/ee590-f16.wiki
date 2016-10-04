@@ -62,7 +62,7 @@ xyz
 
 Try drawing the FSM out to see what it does. Look up Finite State Machine on Wikipedia if you need more information.
 
-0. Make an input file for your fsm program that recognizes valid decimal numbers like 
+0. Make an input file for your fsm program named fsm.csv that recognizes valid decimal numbers like 
 
 ```c
 1.0
