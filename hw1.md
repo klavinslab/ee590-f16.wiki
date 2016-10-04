@@ -9,18 +9,21 @@
 0. Similar to K&R exercise 1-20, write a program that takes two arguments: a file name and a number n. Print the file with all tabs replaced by n spaces. You may need to use the <stdlib.h> library function atoi to convert the number n passed as an argument in argv to an actual number. Usage should look like
 
 ```c
+make detab
 ./detab filename n
 ```
 
 0. Write a program that takes as input a file specified on the command line and prints out the reverse of the file. Usage should look like
 
 ```c
+make reverse
 ./reverse file
 ```
 
 0. Get the code from lecture 1 for the fsm and compile it. Try doing
 
 ```c
+make fsm
 ./fsm abbc
 ./fsm abbac
 ```
