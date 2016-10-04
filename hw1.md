@@ -34,7 +34,7 @@ make fsm
 ./fsm file string
 ```
 
-Use a comma separated value (.csv) file for the input. The first line should have the alphabet. The second line should list the accept states in the fsm. All other states should reject. The remaining lines should be state numbers, separated by commas. For example, the FSM we discussed in class would have an input file abc.csv:
+Use a comma separated value (.csv) file for the input. The first line should have the alphabet. The second line should list the accept states in the fsm. If there are multiple accept states, they should be comma separated. All other states should reject. The remaining lines should be state numbers, separated by commas. For example, the FSM we discussed in class would have an input file abc.csv:
 
 ```c
 abc
