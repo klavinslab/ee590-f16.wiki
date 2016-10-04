@@ -6,4 +6,4 @@
 
 ## Homework
 
-* [[HW1]] Due 10/5 at 5pm.
+* [[HW1]] Due 10/5 at 11:59pm.
