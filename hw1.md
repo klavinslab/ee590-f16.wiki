@@ -28,7 +28,7 @@
     ./fsm abbac
     ```
 
-0. Extend the FSM example discussed in class to take an arbitrary FSM in a file and run it on a given string. You might want to use the <stdio.h> functions fopen and fscanf (see [here](https://www.tutorialspoint.com/c_standard_library/c_function_fscanf.htm). Usage should look like
+0. Extend the FSM example discussed in class to take an arbitrary FSM in a file and run it on a given string. You can assume the alphabet will not be larger than 100 characters, and the state machine matrix no larger than 100 X 100. You might want to use the <stdio.h> functions fopen and fscanf (see [here](https://www.tutorialspoint.com/c_standard_library/c_function_fscanf.htm). Usage should look like
 
     ```c
     ./fsm file string
