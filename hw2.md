@@ -14,7 +14,8 @@
     Your program should take as input the stack csv file and a string command for manipulating the stack. 
     Your program should write the resulting stack to the same stack.csv file.
  
-    The 4 commands will be: pop, print_top, and swap_top in your code.
+    The 3 commands will be: pop, print_top, and swap_top in your code. Be sure to write a function for each.
+    
     In addition to writing the result to stack.csv, each command has also a screen output (print to console).
 
     pop - pops the top element off the stack. screen output is popped element.
