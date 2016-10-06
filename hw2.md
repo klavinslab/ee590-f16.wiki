@@ -40,7 +40,30 @@
     2
     3
     ```
+
+0. Similar to K&R exercise 5-9, write a program that converts the Day of Year to its corresponding Month and Day and vice versa (convert Month and Day to Day of Year). Read sections 5.7-5.9 and rewrite the routines day_of_year and month_day with pointers instead of indexing. (As always, I will be looking at your code.) As with the code in K&R you should take into account leap years. 
     
-    Another example:
+    Your program should be called "day.c".
+
+    Ex of Month/Day to DayofYear conversion: Inputs are the year (1988) and the day of year (60)
     ```c
-    ./stack stack.csv print_top
+    make day
+    ./day 1988 60
+    ```
+    
+    Correct output is Feb 29
+    ```c
+    2 29
+    ```
+
+    Ex of DayofYear to Month/Day conversion: Inputs are year (1988), month (2), and day of month (29)
+
+    ```c
+    ./day 1988 2 29
+    ```
+
+    Correct output is 60th day of the year
+    ```c
+    60
+    ```
+
