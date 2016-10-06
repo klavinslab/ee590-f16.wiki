@@ -4,21 +4,21 @@
 
 0. Read K&R Chapters 5-8.
 
-0. Similar to K&R exercise 4-4, write a program that takes two arguments: a file name and a string s. Make a csv file named "stack.csv" which defines the elements of a stack. An example of a defined stack would look like:
+0. Similar to K&R exercise 4-4, write a program that takes two arguments: a file name and a string s. The input file is a csv file (ex. "stack.csv") which defines the elements of a stack. An example of a defined stack would look like:
     ```c
     1
     2
     3
     ```
     Here the number 1 is at the top of the stack and the number 3 is at the bottom. 
-    Your program should take as input the stack csv file and a string command for manipulating the stack. 
-    Your program should write the resulting stack to the same stack.csv file.
+    Your program should take as input the csv file and a string command for manipulating the stack. 
+    Your program should write the resulting stack to the same csv file.
  
     The 3 commands will be: pop, print_top, and swap_top 
 
     Be sure to write a function for each in your code.
     
-    In addition to writing the result to stack.csv, each command has also a screen output (print to console).
+    In addition to writing the result to the csv file, each command has also a screen output (print to console).
 
     pop - pops the top element off the stack. screen output is popped element.
 
