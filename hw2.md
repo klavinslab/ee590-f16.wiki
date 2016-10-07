@@ -1,6 +1,6 @@
 # Homework Two: DRAFT - TO BE FINALIZED FRIDAY OCT 7 at 5PM.
 
-0. Make a new directory called "hw2" in your github repository.
+0. Make a new directory called "hw2" in your github repository. Make subdirectories with separate code and separate Makefiles for problems 3, 4 and 5. Call these directories prob3, prob4, and prob5. 
 
 0. Read K&R Chapters 5-8.
 
@@ -25,7 +25,7 @@
     print_top - prints the top element of the stack without popping it. screen output is the top element.
 
     swap_top - swaps the top two elements in the stack (if there are not enough elements to swap, leaves the 
-    stack the same. screen output is the full stack.
+    stack the same). Screen output is the full stack.
 
     ```c
     make stack
@@ -41,9 +41,11 @@
     3
     ```
 
+    We will test your code by first defining an arbitrary stack in a file and then calling your 'stack' with sequence of pops, prints and swaps. 
+
 0. Similar to K&R exercise 5-9, write a program that converts the Day of Year to its corresponding Month and Day and vice versa (convert Month and Day to Day of Year). Read sections 5.7-5.9 and rewrite the routines day_of_year and month_day with pointers instead of indexing. (As always, I will be looking at your code.) As with the code in K&R you should take into account leap years. Results should be printed to the console.
     
-    Your program should be called "day.c".
+    Your executable file should be called "day".
 
     Ex of Month/Day to DayofYear conversion: Inputs are the year (1988) and the day of year (60)
     ```c
@@ -67,8 +69,36 @@
     60
     ```
 
-0. Matrix multiplication: TBA
+0. Copy the ee590/lec2 code into your prob5 directory, make and then run ./example. Implement the following methods to the matrix library. 
 
-0. Matrix Inverses: TBA
+    ```c
+    Matrix * matrix_equal ( Matrix * A, Matrix * B ); /* return 1 if A == B (element wise) and 0 otherwise */
+    Matrix * matrix_identity ( int n );               /* return the nxn identity matrix */
+    Matrix * matrix_scale ( Matrix * M, double * s ); /* return s * M, multiplying each element of M by s */
+    Matrix * matrix_transpose ( Matrix * M );         /* return the transpose of M */
+    Matrix * matrix_mult ( Matrix * A, Matrix * B );  /* return A*B using matrix multiplication */
+    Matrix * matrix_power ( Matrix * M, int n );      /* return M^n = M * M * ... * M (n times ) */
+    ```
 
-0. Matrix Powers: TBA
+    Test your code using random matrices or example matrices that you read in. We have added a matrix input method that expects files that look something like the following:
+
+    ```c
+    3,3
+    1.0,  2.3, -0.5
+    1.0,  0.0,  0.0
+    4.0, -1.5,  5.6
+    ```
+
+    The first two numbers are the dimensions (rows, columns) and the remaining entries are the elements of the matrix separated by commas or newlines. Whitespace is ignored.
+   
+    We will grade this problem by overwriting example.c with our own example.c code and recompiling. It will read matrices that we add to your data directory (see the current example.c) and transpose them, multiply them, raise them to various powers, and check the results.
+
+    Although we will not try to break your code by using negative dimensions or other incorrect calls, your code should sanity check the arguments to each method.    
+
+0. If you get this far, try implementing the inverse of a matrix (this will not be graded):
+
+    ```c
+    Matrix * matrix_inverse ( Matrix * M );          /* returns the inverse of M */
+    ```
+
+    The easiest to understand method will be to use the "matrix of co-factors" method, described [here](https://en.wikipedia.org/wiki/Invertible_matrix#Analytic_solution). Make sure to check that the determinant is not zero and exit(-1) if it is zero.
