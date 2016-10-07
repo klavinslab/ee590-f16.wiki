@@ -1,4 +1,4 @@
-# Homework Two: DRAFT - TO BE FINALIZED FRIDAY OCT 7 at 5PM.
+# Homework Two
 
 0. Make a new directory called "hw2" in your github repository. Make subdirectories with separate code and separate Makefiles for problems 3, 4, 5, and 6. Call these directories prob3, prob4, prob5, and prob6. Note: **You should be testing all of your code on a variety of inputs to see if it works on each.** We will do the same, but you should not rely on us debug your code. We encourage you to put a README.txt file in each problem directory with a summary of how you tested your code and what were the results.
 
