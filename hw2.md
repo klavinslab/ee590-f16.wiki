@@ -1,4 +1,4 @@
-# Homework Two
+# Homework Two: DRAFT - TO BE FINALIZED FRIDAY OCT 7 at 5PM.
 
 0. Make a new directory called "hw2" in your github repository.
 
@@ -67,3 +67,8 @@
     60
     ```
 
+0. Matrix multiplication: TBA
+
+0. Matrix Inverses: TBA
+
+0. Matrix Powers: TBA
