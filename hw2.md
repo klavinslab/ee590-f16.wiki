@@ -4,6 +4,8 @@
 
     Because we will be grading most of this homework with a script, please read through this entire assignment carefully and let us as soon as possible know if you see anything ambiguous or problematic.
 
+    Also, because we may be compiling your code on a different OS, make sure there are no *.o files or binaries committed to github. You should only commit *.c, *.h, Makefiles, and potentially data files to github.
+
 0. Read K&R Chapters 5-8.
 
 0. Similar to K&R exercise 4-4, write a program that takes two arguments: a file name and a string s. The input file is a csv file (ex. "stack.csv") which defines the elements of a stack. An example of a defined stack would look like:
