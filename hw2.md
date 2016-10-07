@@ -1,6 +1,6 @@
 # Homework Two: DRAFT - TO BE FINALIZED FRIDAY OCT 7 at 5PM.
 
-0. Make a new directory called "hw2" in your github repository. Make subdirectories with separate code and separate Makefiles for problems 3, 4 and 5. Call these directories prob3, prob4, and prob5. Note: **You should be testing all of your code on a variety of inputs to see if it works on each.** We will do the same, but you should not rely on us debug your code. We encourage you to put a README.txt file in each problem directory with a summary of how you tested your code and what were the results.
+0. Make a new directory called "hw2" in your github repository. Make subdirectories with separate code and separate Makefiles for problems 3, 4, 5, and 6. Call these directories prob3, prob4, prob5, and prob6. Note: **You should be testing all of your code on a variety of inputs to see if it works on each.** We will do the same, but you should not rely on us debug your code. We encourage you to put a README.txt file in each problem directory with a summary of how you tested your code and what were the results.
 
     Because we will be grading most of this homework with a script, please read through this entire assignment carefully and let us as soon as possible know if you see anything ambiguous or problematic.
 
@@ -99,10 +99,12 @@
 
     Although we will not try to break your code by using negative dimensions or other incorrect calls, your code should sanity check the arguments to each method.    
 
-0. If you get this far, try implementing the inverse of a matrix (this will not be graded):
+0. Implement the inverse of a matrix.
 
     ```c
     Matrix * matrix_inverse ( Matrix * M );          /* returns the inverse of M */
     ```
 
     The easiest to understand method will be to use the "matrix of co-factors" method, described [here](https://en.wikipedia.org/wiki/Invertible_matrix#Analytic_solution). Make sure to check that the determinant is not zero and exit(-1) if it is zero.
+
+    We will grade this problem the same way we grade the previous problem, within a custom example.c file that we compile with your code. It will define a few matrices, multiply by their inverses and see if the result is the identity matrix.
