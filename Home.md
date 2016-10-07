@@ -8,4 +8,5 @@
 ## Homework
 
 * [[HW1]] Due 10/5 at 11:59pm.
-* [[HW2]] DRAFT!!! Due TBA.
+
+* [[HW2]] Due Wednesday (10/12) at 11:59pm. Our code will clone your code at this time. Changes you make after this time will be considered late. Your code can be turned in late, by Thursday (10/13) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
