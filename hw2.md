@@ -2,6 +2,8 @@
 
 0. Make a new directory called "hw2" in your github repository. Make subdirectories with separate code and separate Makefiles for problems 3, 4 and 5. Call these directories prob3, prob4, and prob5. Note: **You should be testing all of your code on a variety of inputs to see if it works on each.** We will do the same, but you should not rely on us debug your code. We encourage you to put a README.txt file in each problem directory with a summary of how you tested your code and what were the results.
 
+    Because we will be grading most of this homework with a script, please read through this entire assignment carefully and let us as soon as possible know if you see anything ambiguous or problematic.
+
 0. Read K&R Chapters 5-8.
 
 0. Similar to K&R exercise 4-4, write a program that takes two arguments: a file name and a string s. The input file is a csv file (ex. "stack.csv") which defines the elements of a stack. An example of a defined stack would look like:
