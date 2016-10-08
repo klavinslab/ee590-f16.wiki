@@ -76,7 +76,7 @@
 0. Copy the ee590/lec2 code into your prob5 directory, make and then run ./example. Implement the following methods to the matrix library. 
 
     ```c
-    Matrix * matrix_equal ( Matrix * A, Matrix * B ); /* return 1 if A == B (element wise) and 0 otherwise */
+    int matrix_equal ( Matrix * A, Matrix * B );      /* return 1 if A == B (element wise) and 0 otherwise */
     Matrix * matrix_identity ( int n );               /* return the nxn identity matrix */
     Matrix * matrix_scale ( Matrix * M, double * s ); /* return s * M, multiplying each element of M by s */
     Matrix * matrix_transpose ( Matrix * M );         /* return the transpose of M */
