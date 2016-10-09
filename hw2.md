@@ -8,7 +8,7 @@
 
 0. Read K&R Chapters 5-8.
 
-0. Similar to K&R exercise 4-4, write a program that takes two arguments: a file name and a string s. The input file is a csv file (ex. "stack.csv") which defines the elements of a stack. An example of a defined stack would look like:
+0. Similar to K&R exercise 4-4, write a program that takes two arguments: a file name and a string s. The input file is a csv file (ex. "stack.csv") which defines the string elements of a stack. An example of a defined stack would look like:
     ```c
     1
     2
