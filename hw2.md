@@ -81,7 +81,7 @@
     Matrix * matrix_scale ( Matrix * M, double s );   /* return s * M, multiplying each element of M by s */
     Matrix * matrix_transpose ( Matrix * M );         /* return the transpose of M */
     Matrix * matrix_mult ( Matrix * A, Matrix * B );  /* return A*B using matrix multiplication */
-    Matrix * matrix_power ( Matrix * M, int n );      /* return M^n = M * M * ... * M (n times ) */
+    Matrix * matrix_power ( Matrix * M, int n );      /* return M^n = M * M * ... * M (n times with n >=0) */
     ```
 
     Test your code using random matrices or example matrices that you read in. We have added a matrix input method that expects files that look something like the following:
