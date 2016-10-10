@@ -107,4 +107,4 @@
 
     The easiest to understand method will be to use the "matrix of co-factors" method, described [here](https://en.wikipedia.org/wiki/Invertible_matrix#Analytic_solution). Make sure to check that the determinant is not zero and exit(-1) if it is zero.
 
-    We will grade this problem the same way we grade the previous problem, within a custom example.c file that we compile with your code. It will define a few matrices, multiply by their inverses and see if the result is the identity matrix.
+    We will grade this problem the same way we grade the previous problem, within a custom example.c file that we compile with your code. It will define a few matrices, multiply by their inverses and see if the result is the identity matrix. Note: Sometimes these algorithms get stuck with very small values (e^(-16)) instead of zero. Our test script will be able to account for that as long as you don't change the underlying implementation of the Matrix class.
