@@ -1,6 +1,6 @@
 # Homework Two
 
-0. Make a new directory called "hw2" in your github repository. Make subdirectories with separate code and separate Makefiles for problems 3, 4, 5, and 6. Call these directories prob3, prob4, prob5, and prob6. Note: **You should be testing all of your code on a variety of inputs to see if it works on each.** We will do the same, but you should not rely on us debug your code. We encourage you to put a README.txt file in each problem directory with a summary of how you tested your code and what were the results.
+0. Make a new directory called "hw2" in your github repository. Make subdirectories with separate code and separate Makefiles for problems 3, 4, and 5. Call these directories prob3, prob4, and prob5. Note: **You should be testing all of your code on a variety of inputs to see if it works on each.** We will do the same, but you should not rely on us debug your code. We encourage you to put a README.txt file in each problem directory with a summary of how you tested your code and what were the results.
 
     Because we will be grading most of this homework with a script, please read through this entire assignment carefully and let us as soon as possible know if you see anything ambiguous or problematic.
 
@@ -99,7 +99,7 @@
 
     Although we will not try to break your code by using negative dimensions or other incorrect calls, your code should sanity check the arguments to each method.    
 
-0. Implement the inverse of a matrix.
+0. Implement the inverse of a matrix as an addition to problem 5.
 
     ```c
     Matrix * matrix_inverse ( Matrix * M );          /* returns the inverse of M */
