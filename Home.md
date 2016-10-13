@@ -2,7 +2,7 @@
 
 ## Lecture Notes 
 
-Note: These links are accessible if you are logged in via your UW account.
+**Note: These links are accessible if you are logged in via your UW account.**
 
 * [Lecture 1](https://docs.google.com/presentation/d/1Rf3coXa74rykuRMUzci3XRiQxD9GK58qDlst4bdgaO4/edit?usp=sharing) : Take the [survey](https://catalyst.uw.edu/webq/survey/klavins/314314).
 * [Lecture 2](https://docs.google.com/a/uw.edu/presentation/d/1Vrieml0KDvyYDAtZ2Il_db2w12UOPF18aMeg6S-_f8U/edit?usp=sharing) 
