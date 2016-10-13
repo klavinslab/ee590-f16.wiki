@@ -1,10 +1,12 @@
 # EE590: Advanced Embedded System Programming
 
-## Lecture Notes
+## Lecture Notes 
+
+Note: These links are accessible if you are logged in via your UW account.
 
 * [Lecture 1](https://docs.google.com/presentation/d/1Rf3coXa74rykuRMUzci3XRiQxD9GK58qDlst4bdgaO4/edit?usp=sharing) : Take the [survey](https://catalyst.uw.edu/webq/survey/klavins/314314).
 * [Lecture 2](https://docs.google.com/a/uw.edu/presentation/d/1Vrieml0KDvyYDAtZ2Il_db2w12UOPF18aMeg6S-_f8U/edit?usp=sharing) 
-
+* [Lecture 3](https://docs.google.com/presentation/d/1QuSiaZzuq0PydlRZx7GpXajmRk_U9Z36K-x34m-XRVY/edit#slide=id.g18421d6b5e_0_116) 
 ## Homework
 
 Your entire grade in this class comes from homework, of which there will be about ten assignments. Each homework is weighted the same in the final calculation of your grade (although the number number of points for each might be different due to the number of problems). Your lowest homework score will be dropped. 
