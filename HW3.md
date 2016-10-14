@@ -27,6 +27,14 @@ DRAFT!!
 
     For each of the above parts, write a unit test that tests it (e.g. for 7, one unit test thats all relations). It is fine to test with example fractions. Document your unit tests with comments at the top of the test the describe how your test works.
 
-3. We have put the matrix class in lec3a and started the matrix template in lec3b. Finish porting the matrix class to the template version. Make a unit test that tests all methods for matrix<double>. Repeat for matrix<int>, matrix<bool>, matrix<fraction>, and matrix<complex>;
+3. We have put the matrix class in lec3a and started the matrix template in lec3b. Finish porting the matrix class to the template version. Make a unit test that tests all methods for matrix<double>. Repeat for matrix<int>, matrix<bool>, matrix<fraction>, and matrix<complex>. The difficult part of this question will be making sure that the mathematical operations that the matrix class does on fractions or complex numbers are supported nicely by your class.
 
-4. algorithms
+4. Make a DFT class with the following methods.
+    1. A constructor that takes an integer n, the number of points in a sequence to be transformed. 
+    1. A method that returns the nxn DFT matrix<complex> for the transform (see [here](https://en.wikipedia.org/wiki/DFT_matrix) for the definition. The class should cache this matrix. That is, if it isn't computed the first time you call the method, it should compute it, otherwise it should return the existing saved copy.
+    1. A method that returns the nxn unitary transform (the DFT matrix scaled by sqrt(n)). This should also be cached.
+    1. A method that returns the inverse of the transform. This should also be cached. Note that due to how slow our determinant method is (and therefore our inverse method), you should not compute it by inverting the DFT matrix, but by defining it directly (see "Expressing the inverse DFT in terms of the DFT" [here](https://en.wikipedia.org/wiki/Discrete_Fourier_transform).
+    1. A method that computes the DFT of a given input sequence. The input sequence should be represented as an nx1 matrix.
+    1. A method that competes the inverse DFT of a given input sequence, also an nx1 matrix.
+
+    Write unit tests for all of the above methods. Also write unit tests that that (a) check that if you apply a dft to a sequence x to get a sequence y, and then and inverse DFT to y to get z, that z *approximately* equals x. 
