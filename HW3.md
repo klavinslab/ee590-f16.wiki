@@ -37,4 +37,10 @@ DRAFT!!
     1. A method that computes the DFT of a given input sequence. The input sequence should be represented as an nx1 matrix.
     1. A method that competes the inverse DFT of a given input sequence, also an nx1 matrix.
 
-    Write unit tests for all of the above methods. Also write unit tests that that (a) check that if you apply a dft to a sequence x to get a sequence y, and then and inverse DFT to y to get z, that z *approximately* equals x. 
+    Write unit tests for all of the above methods. 
+
+    Also write unit tests that that 
+
+      * check that if you apply a dft to random sequence x to get a sequence y, and then and inverse DFT to y to get z, that z *approximately* equals x. That is, check that x-epsilon < z < x + epsilon, where epsilon is a nx1 of small numbers, like 0.001. 
+
+      * check that if you raise the unitary matrix to the fourth power you get (approximately) the identity matrix.
