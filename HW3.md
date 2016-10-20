@@ -27,7 +27,7 @@ DRAFT!!
 
     For each of the above parts, write a unit test that tests it (e.g. for 7, one unit test thats all relations). It is fine to test with example fractions. Document your unit tests with comments at the top of the test the describe how your test works.
 
-3. We have put the matrix class in lec3a and started the matrix template in lec3b. Finish porting the matrix class to the template version. Make a unit test that tests all methods for matrix <double>. Repeat for matrix<int>, matrix<bool>, matrix<fraction>, and matrix<complex>. The difficult part of this question will be making sure that the mathematical operations that the matrix class does on fractions or complex numbers are supported nicely by your class.
+3. We have put the matrix class in lec3a and started the matrix template in lec3b. Finish porting the matrix class to the template version. Make a unit test that tests all methods for matrix of type double. Repeat for matrices of types int, bool, fraction, and complex. The difficult part of this question will be making sure that the mathematical operations that the matrix class does on fractions or complex numbers are supported nicely by your class.
 
 4. Make a DFT class with the following methods.
     1. A constructor that takes an integer n, the number of points in a sequence to be transformed. 
