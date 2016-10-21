@@ -46,10 +46,13 @@
 GRADING
 ===
 We will grade this homework without a script by running your tests directly, using lec3a as a model. For example, to grade problem 1, we will do the following from your ee590 repo:
-    * cd hw3/p1
-    * make
-    * cd test
-    * ./test.sh
+
+
+    > cd hw3/p1
+    > make
+    > cd test
+    > ./test.sh
+
 We will look at the test files (test/1.cc, test/2.cc, ...) to make sure that they (a) have comments describing what they are testing and (b) that the code properly tests whatever it is supposed to test.
 
 NOTE: The way to do problem four is to use your complex number class with your matrix template. Thus, you can put problems three and four into the same directory (hw3/p3) if you want. 
