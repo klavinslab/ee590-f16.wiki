@@ -56,4 +56,4 @@ If you name your directories something slightly different that is fine. All the 
 
 NOTE: The way to do problem four is to use your complex number class with your matrix template. Thus, you can put problems three and four into the same directory (hw3/p3) if you want. 
 
-NOTE: If you want to put a README.txt file in your hw3 directory that explains anything you think is non-obvious, that would be a good idea too.
+NOTE: If you want to put a README.txt file in your hw3 directory that explains anything you think is non-obvious, that would be a good idea too (totally optional though).
