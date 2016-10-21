@@ -53,6 +53,6 @@ We will grade this homework without a script by running your tests directly, usi
     > cd test
     > ./test.sh
 
-We will look at the test files (test/1.cc, test/2.cc, ...) to make sure that they (a) have comments describing what they are testing and (b) that the code properly tests whatever it is supposed to test.
+All the tests should pass. We will spot check the test files (test/1.cc, test/2.cc, ...) to make sure that they (a) have comments describing what they are testing and (b) that the test code properly tests whatever it is supposed to test.
 
 NOTE: The way to do problem four is to use your complex number class with your matrix template. Thus, you can put problems three and four into the same directory (hw3/p3) if you want. 
