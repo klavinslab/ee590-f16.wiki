@@ -18,7 +18,7 @@
     1. The conjugate (should return a new complex number).
     1. Addition, subtraction multiplication, and division. 
     1. Unary negation.
-    1. Magnitude and angle methods.
+    1. Magnitude and angle methods. Angle should be in radians.
     1. Raising a complex number to a power.
     1. Raising e to the power of a given complex number (e.g. e^{pi*i) should be -1).
     1. Overload the << operator so you can print complex numbers nicely.
