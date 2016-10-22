@@ -14,7 +14,7 @@
 2. Make a class for complex numbers with doubles for the real and imaginary parts. Make sure to implement at least the following methods:
     1. A constructor so you can write, for example, complex x(3,4), to get 3 + 4i.
     1. A copy constructor.
-    1. Overload the '=' operation so you can write, fraction x = 5.23, for real numbers.
+    1. Overload the '=' operation so you can write, complex x = 5.23, for real numbers.
     1. The conjugate (should return a new complex number).
     1. Addition, subtraction multiplication, and division. 
     1. Unary negation.
