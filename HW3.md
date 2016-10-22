@@ -23,7 +23,7 @@
     1. Raising e to the power of a given complex number (e.g. e^{pi*i) should be -1).
     1. Overload the << operator so you can print complex numbers nicely.
 
-    For each of the above parts, write a unit test that tests it (e.g. for vii, one unit test thats all relations). It is fine to test with example fractions. Document your unit tests with comments at the top of the test the describe how your test works.
+    For each of the above parts, write a unit test that tests it (e.g. for vii, one unit test thats all relations). It is fine to test with example complex numbers. Document your unit tests with comments at the top of the test the describe how your test works.
 
 3. We have put the matrix class in lec3a and started the matrix template in lec3b. Finish porting the matrix class to the template version. Make a unit test that tests all methods for matrix of type double. Repeat for matrices of types int, bool, fraction, and complex. The difficult part of this question will be making sure that the mathematical operations that the matrix class does on fractions or complex numbers are supported nicely by your class.
 
