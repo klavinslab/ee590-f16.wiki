@@ -4,7 +4,7 @@
 
 **Note: These links are accessible if you are logged in via your UW account.**
 
-* [Lecture 1](https://docs.google.com/presentation/d/1Rf3coXa74rykuRMUzci3XRiQxD9GK58qDlst4bdgaO4/edit?usp=sharing) : Take the [survey](https://catalyst.uw.edu/webq/survey/klavins/314314): Introduction to C
+* [Lecture 1](https://docs.google.com/presentation/d/1Rf3coXa74rykuRMUzci3XRiQxD9GK58qDlst4bdgaO4/edit?usp=sharing): Take the [survey](https://catalyst.uw.edu/webq/survey/klavins/314314): Introduction to C
 * [Lecture 2](https://docs.google.com/a/uw.edu/presentation/d/1Vrieml0KDvyYDAtZ2Il_db2w12UOPF18aMeg6S-_f8U/edit?usp=sharing): Matrix "class"
 * [Lecture 3](https://docs.google.com/presentation/d/1QuSiaZzuq0PydlRZx7GpXajmRk_U9Z36K-x34m-XRVY/edit#slide=id.g18421d6b5e_0_116): C++
 * [Lecture 4](https://docs.google.com/presentation/d/1nOkaG6TESCKJKOjng36KQUNSyCvnNScwVTTDYgtGNbQ/edit?usp=sharing): JSON
