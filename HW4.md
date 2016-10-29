@@ -22,7 +22,7 @@ As usual, you will put your code in your ee590/hw4 directory. There is only one 
   "ee590": "is fun",
   "C++": [ "is", { "adjective": "arcane" } ],
   "Ruby": { "used by": "hipsters", "poetic": true },
-  "Java": [ "JavaHomeworkAssignmentTestCodeLibraryAssessorFuncTest", 0, null, null, "zero", {} ],
+  "Java": [ "JavaHomeworkAssignmentTestCodeLibraryAssessorFuncTest", 0, null, "zero", {} ],
   "Javascript": "Resistance is futile"
 }
 ```
