@@ -19,3 +19,5 @@ Your entire grade in this class comes from homework, of which there will be abou
 * [[HW2]] Due Wednesday (10/12) at 11:59pm. Our code will clone your code at this time. Changes you make after this time will be considered late. Your code can be turned in late, by Thursday (10/13) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
 
 * [[HW3]] Due Wednesday (10/26) at 11:59pm. Late, by Thursday (10/27) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
+
+* [[HW4]] Due Wednesday (11/2) at 11:59pm. Late, by Thursday (11/3) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
