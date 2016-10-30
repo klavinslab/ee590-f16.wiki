@@ -12,7 +12,7 @@ As usual, you will put your code in your ee590/hw4 directory. There is only one 
 
 1. The developer mentioned above wrote code that adjusts the size of an array when the user sets a value beyond the current max index range, but forgot to commit the code. He must have been so excited about his new job that he forgot. You should add this functionality back into the Array class. 
 
-1. Add a String class that derives from Object. Use the <string> type from C++ for the underlying data. Implement the virtual methods required of the new class, in particular String::get().
+1. Add a String class that derives from Object. Use the <string> type from C++ for the underlying data. Implement the virtual methods required of the new class.
 
 1. Add a Boolean class that derives from Object. Use the C++ bool type. Implement the virtual methods required of the new class.
 
