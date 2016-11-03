@@ -2,7 +2,7 @@ DRAFT
 
 1. Improve the **number** function in the Tokenizer class to accept negative numbers and exponents, such as -12.3 or 3.4e5 or 1.2e-3. Capital or lowercase e is okay. Write a test for this behavior.
 
-1. Extend the JSON parser to include numerical expressions instead of just constant numbers. Use the operators +, -, *, /, and % as well as parenthesized expressions. For example, you should be able to read this JSON:
+1. Extend the JSON tokenizer and parser to include numerical expressions instead of just constant numbers. Use the operators +, -, *, /, and % as well as parenthesized expressions. For example, you should be able to read this JSON:
     ```
     {
       "first": 1.5 - 1 * ( 2 + 3 ) / 2.0,
