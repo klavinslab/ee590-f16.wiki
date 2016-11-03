@@ -8,7 +8,7 @@
 * [Lecture 2](https://docs.google.com/a/uw.edu/presentation/d/1Vrieml0KDvyYDAtZ2Il_db2w12UOPF18aMeg6S-_f8U/edit?usp=sharing): Matrix "class"
 * [Lecture 3](https://docs.google.com/presentation/d/1QuSiaZzuq0PydlRZx7GpXajmRk_U9Z36K-x34m-XRVY/edit#slide=id.g18421d6b5e_0_116): C++
 * [Lecture 4](https://docs.google.com/presentation/d/1nOkaG6TESCKJKOjng36KQUNSyCvnNScwVTTDYgtGNbQ/edit?usp=sharing): JSON
-
+* [Lecture 5](https://docs.google.com/presentation/d/1y9U-O0lcqDUDyBSbbVcQv79OWtR80_DIj2NFErx5K5M/edit?usp=sharing): Lexical analyzers and parsers.
 
 ## Homework
 
@@ -21,3 +21,6 @@ Your entire grade in this class comes from homework, of which there will be abou
 * [[HW3]] Due Wednesday (10/26) at 11:59pm. Late, by Thursday (10/27) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
 
 * [[HW4]] Due Wednesday (11/2) at 11:59pm. Late, by Thursday (11/3) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
+
+* [[HW5]] Due Wednesday (11/9) at 11:59pm. Late, by Thursday (11/10) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
+ 
