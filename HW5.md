@@ -14,7 +14,9 @@
 
     If a numerical expression would produce an error in C++, throw that same error (e.g. division by zero). You should catch such exceptions and re-throw them with the ParserException class. 
 
-    Make sure that % is only applied to ints and returns an int. Make sure that whenever / is applied to two ints it also returns an it. Otherwise, upgrade the result to a double. You could do this by extending the Token class to have INTEGER and DOUBLE instead of just NUMBER. In addition, you might have the Number object store either a double or an int, and have an is_int() method for Number to keep track of ints. However, any way you solve this problem is fine as long as the tests work.
+    **Option 1 (Harder)**: Make sure that % is only applied to ints and returns an int. Make sure that whenever / is applied to two ints it also returns an it. Otherwise, upgrade the result to a double. You could do this by extending the Token class to have INTEGER and DOUBLE instead of just NUMBER. In addition, you might have the Number object store either a double or an int, and have an is_int() method for Number to keep track of ints. However, any way you solve this problem is fine as long as the tests work.
+
+    **Option 2 (Easier)**: Just treat all numbers as doubles.
 
     Return an error if operations are applied to non-numerical values. Write tests that check all operators, integer operations, and error conditions.
 
