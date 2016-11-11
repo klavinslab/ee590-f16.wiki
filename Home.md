@@ -9,6 +9,7 @@
 * [Lecture 3](https://docs.google.com/presentation/d/1QuSiaZzuq0PydlRZx7GpXajmRk_U9Z36K-x34m-XRVY/edit#slide=id.g18421d6b5e_0_116): C++
 * [Lecture 4](https://docs.google.com/presentation/d/1nOkaG6TESCKJKOjng36KQUNSyCvnNScwVTTDYgtGNbQ/edit?usp=sharing): JSON
 * [Lecture 5](https://docs.google.com/presentation/d/1y9U-O0lcqDUDyBSbbVcQv79OWtR80_DIj2NFErx5K5M/edit?usp=sharing): Lexical analyzers and parsers.
+* [Lecture 6](https://docs.google.com/presentation/d/1CWxUAN2sVusAqkOolc1-dfC4wRYbDmnle6cNsdfi65A/edit?usp=sharing): Itro to J a v a S c r i p t.
 
 ## Homework
 
