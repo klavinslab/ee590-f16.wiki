@@ -28,5 +28,5 @@ Your entire grade in this class comes from homework, of which there will be abou
 
 * [[HW6]] Due Wednesday (11/16) at 11:59pm. Late, by Thursday (11/17) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
 
-
+* [[HW7]] Due Monday (11/28) at 11:59pm. Late, by Tuesday (11/29) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
  
