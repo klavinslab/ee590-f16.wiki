@@ -77,16 +77,15 @@
 
     The server should return an error of the appropriate form if the command is not well formed, if there is no data for the given key, or if there is no data for the given host.
 
-0. Make a client program that takes takes a hostname and port as command line arguments does the following:
+0. Make a client program called "save_cpu" that takes takes a hostname and port as command line arguments does the following:
 
     0. Figures out its cpu load as percentage of time in "user" mode averaged over all cores. This can be computed from the output of require('os').cpus().
     0. Connects to the server and does a handshake.
     0. Puts its cpu load using a key called "cpu load".
     0. Tests all forms of get to retrieve its cpu load, printing the results to the console.
+    0. Exits
+
+Importantly, you should make sure not to advance to the next step in this sequence until a result is returned by the server for the previous step.
 
 0. If you have access to another computer on your local area network, install your client on it and connect to your server so you can see if you can save data from multiple clients.
-
-
-
-    
 
