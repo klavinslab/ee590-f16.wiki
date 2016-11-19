@@ -81,5 +81,7 @@
 
     Importantly, you should make sure not to advance to the next step in this sequence until a result is returned by the server for the previous step.
 
-0. If you have access to another computer on your local area network, install your client on it and connect to your server so you can see if you can save data from multiple clients.
+0. OPTIONAL: If you have access to another computer on your local area network, install your client on it and connect to your server so you can see if you can save data from multiple clients.
+
+0. OPTIONAL: Fire up an AWS instance with Ubuntu on it, install node and your server, and tell us what the IP address of your server is on Slack!
 
