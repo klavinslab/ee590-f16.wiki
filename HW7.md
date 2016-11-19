@@ -35,9 +35,9 @@
     { "result": "ok" }
     ```
 
-    The effect of the put command should be to create **or replace** the data for the given key for the given client.   
+    The effect of the put command should be to create **or replace** the data for the given key for the given client. The server should return an error of the form <tt>{ "error": STRING }</tt> if the format of the the command is incorrect. For example, if the key is not a string, or the value is not a string, number or Boolean, or if the timestamp is missing or not a positive integer, etc.
 
-    The server should return an error of the form <tt>{ "error": STRING }</tt> if the format of the the command is incorrect. For example, if the key is not a string, or the value is not a string, number or Boolean, or if the timestamp is missing or not a positive integer, etc.
+    <hr />
 
     **Get (Three different forms)**
     ```javascript
@@ -69,13 +69,7 @@
     { "value": STRING|NUMBER|BOOLEAN, "timestamp": UNIXTIME, "received": UNIXTIME }
     ```
 
-    which is the entry for the key for the requested host. It should be the result of 
- 
-    ```javascript
-    clients[host][key]
-    ```
-
-    The server should return an error of the appropriate form if the command is not well formed, if there is no data for the given key, or if there is no data for the given host.
+    which is the entry for the key for the requested host. It should be the result of <tt>clients[host][key]</tt>. The server should return an error of the appropriate form if the command is not well formed, if there is no data for the given key, or if there is no data for the given host.
 
 0. Make a client program called "save_cpu" that takes takes a hostname and port as command line arguments does the following:
 
