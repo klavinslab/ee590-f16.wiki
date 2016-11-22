@@ -1,9 +1,16 @@
-0. Build a server (call it data_server) that communicates in JSON that allows clients to connect and save arbitrary key:value pairs. The server should store information in a <tt>clients</tt> hash. The keys of the hash should be strings corresponding to the address of the client, which can be obtained via <tt>jsocket.address().address</tt>. The values of the hash should be a hash of the form 
+0. Build a server (call it data_server) that communicates in JSON that allows clients to connect and save arbitrary key:value pairs. The server should store information in a <tt>clients</tt> hash. The keys of the hash should be strings corresponding to the address of the client, which can be obtained via <tt>jsocket.address().address</tt>. The clients hash should eventually look like:
 
     ```javascript
-    { 
+    {
+      IP_ADDRESS1: {  
        key1: { value: STRING|NUMBER|BOOLEAN, timestamp: UNIXTIME, received: UNIXTIME },
        key2: ...
+      },
+      IP_ADDRESS2: {  
+       key1: { value: STRING|NUMBER|BOOLEAN, timestamp: UNIXTIME, received: UNIXTIME },
+       key2: ...
+      },
+      ...
     }
     ```
 
