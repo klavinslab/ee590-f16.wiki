@@ -11,6 +11,7 @@
 * [Lecture 5](https://docs.google.com/presentation/d/1y9U-O0lcqDUDyBSbbVcQv79OWtR80_DIj2NFErx5K5M/edit?usp=sharing): Lexical analyzers and parsers.
 * [Lecture 6](https://docs.google.com/presentation/d/1CWxUAN2sVusAqkOolc1-dfC4wRYbDmnle6cNsdfi65A/edit?usp=sharing): Intro to J a v a S c r i p t.
 * [Lecture 7](https://docs.google.com/presentation/d/1imoLM1tluUVOXuoWJvplLBt-HGheGgU_nBJeqxFabcs/edit?usp=sharing): Basic Networking
+* [Lecture 8](https://docs.google.com/presentation/d/1wSaMKKNl9YB5d-OcHjQSaEZOfprqP8FBRRI3LqZQ9H8/edit?usp=sharing): SQL
 
 ## Homework
 
