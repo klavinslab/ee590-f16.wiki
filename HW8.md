@@ -13,3 +13,9 @@ WARMUP: The problems below are designed test your understanding of SQL and some 
 1. Write a query finds the ten most popular (most purchased) tracks.
 
 1. Write a SQL query to list the titles of all albums with tracks longer than 6 minutes on them. Note that the length of a track is in milliseconds in the database.
+
+1. Write a query that lists the name of each album, the number of songs on the album, and the total duration of the album.
+
+1. Write a query that lists the name of each artist and the duration in minutes of all tracks made by the artist (assuming the artist wrote all tracks on an album for which they are the artist). List only the top ten most productive artists.
+
+1. Write a query that lists the name of each artist and the amount of money that has been spent on tracks made by that artist. List only the top ten highest grossing artists.
