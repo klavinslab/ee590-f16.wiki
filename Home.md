@@ -21,13 +21,16 @@ Your entire grade in this class comes from homework, of which there will be abou
 
 * [[HW2]] Due Wednesday (10/12) at 11:59pm. Our code will clone your code at this time. Changes you make after this time will be considered late. Your code can be turned in late, by Thursday (10/13) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
 
-* [[HW3]] Due Wednesday (10/26) at 11:59pm. Late, by Thursday (10/27) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
+* [[HW3]] Due Wednesday (10/26) at 11:59pm. Late, by Thursday (10/27) at 11:59pm. 
 
-* [[HW4]] Due Wednesday (11/2) at 11:59pm. Late, by Thursday (11/3) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
+* [[HW4]] Due Wednesday (11/2) at 11:59pm. Late, by Thursday (11/3) at 11:59pm. 
 
-* [[HW5]] Due Wednesday (11/9) at 11:59pm. Late, by Thursday (11/10) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
+* [[HW5]] Due Wednesday (11/9) at 11:59pm. Late, by Thursday (11/10) at 11:59pm. 
 
-* [[HW6]] Due Wednesday (11/16) at 11:59pm. Late, by Thursday (11/17) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
+* [[HW6]] Due Wednesday (11/16) at 11:59pm. Late, by Thursday (11/17) at 11:59pm. 
 
-* [[HW7]] Due Monday (11/28) at 11:59pm. Late, by Tuesday (11/29) at 11:59pm. So she knows to check your homework again, please contact Leli via your dedicated Slack channel with her to inform her you are turning it in late.
+* [[HW7]] Due Monday (11/28) at 11:59pm. Late, by Tuesday (11/29) at 11:59pm. 
  
+* [[HW8]] Due Wednesday (12/7) at 11:59pm. Late, by Tuesday (12/8) at 11:59pm. 
+
+* [[HW9]] Due Friday (12/16) at 11:59pm. Late homework for this assignment will not be accepted.
