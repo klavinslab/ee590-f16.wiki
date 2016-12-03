@@ -2,7 +2,7 @@ For this homework you should use the Chinook sample database. For each problem, 
 ```bash
 prob1.sql | sqlite3 test.db
 ```
-WARMUP: Try writing some simple queries. Read through the intro chapters of one of the books I recommended in the lecture and make sure you understand SELECT and in particular JOIN, ON, WHERE, LIMIT, SORT, GROUP BY, COUNT, and other modifications you can make to select's behavior.
+WARMUP: The problems below are designed test your understanding of SQL and some are fairly challenging. Before attempting them, try writing some queries of increasing complexity. Read through the intro chapters of one of the books I recommended in the lecture and make sure you understand SELECT and in particular JOIN, ON, WHERE, LIMIT, SORT, GROUP BY, COUNT, and other modifications you can make to select's behavior. Make up an interesting query that tests your understanding of each keyword. 
 
 1. Write a query that lists the names and durations in minutes:seconds all tracks on the album "Temple of the Dog". For this you will need to write an inner join with an "ON" expression that ensures that album id is the same for each row, and a "WHERE" expression that finds the desired album. 
 
