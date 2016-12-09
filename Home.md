@@ -12,7 +12,7 @@
 * [Lecture 6](https://docs.google.com/presentation/d/1CWxUAN2sVusAqkOolc1-dfC4wRYbDmnle6cNsdfi65A/edit?usp=sharing): Intro to J a v a S c r i p t.
 * [Lecture 7](https://docs.google.com/presentation/d/1imoLM1tluUVOXuoWJvplLBt-HGheGgU_nBJeqxFabcs/edit?usp=sharing): Basic Networking
 * [Lecture 8](https://docs.google.com/presentation/d/1wSaMKKNl9YB5d-OcHjQSaEZOfprqP8FBRRI3LqZQ9H8/edit?usp=sharing): SQL
-
+* [Lecture 9](https://docs.google.com/presentation/d/1BwuLGdVZdDJC9dSKNHV53TE2ZsdUXDAczAhLzLmX0UU/edit?usp=sharing): Promises, Active Record, Wrapup
 ## Homework
 
 Your entire grade in this class comes from homework, of which there will be about ten assignments. Each homework is weighted the same in the final calculation of your grade (although the number number of points for each might be different due to the number of problems). Your lowest homework score will be dropped. 
