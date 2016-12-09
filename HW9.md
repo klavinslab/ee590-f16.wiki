@@ -3,7 +3,7 @@ Overview
 
 For the final homework, choose **one** of the following mini-project ideas. The format of your resulting project should be in the form of a github repository with the following in it:
 
-* All course code and instructions for cloning your project and getting it to run. If you use external libraries, make sure you indicate how those should be installed.
+* All code and instructions for cloning your project and getting it to run. If you use external libraries, make sure you indicate how those should be installed.
 * Your code should include tests that can be run to show how your system works.
 * You should include a README.md file (which will show on the front page of your repo) with documentation on how your code works. You should also describe the design choices you made; evaluate how well your code accomplishes what you set out to do; discuss what you would do in the future to extend, complete, or improve your code.
 
